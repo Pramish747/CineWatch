@@ -3,7 +3,7 @@ import axios from "axios";
 
 axios.defaults.withCredentials = true;
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000/api";
+const API_URL = import.meta.env.VITE_API_URL || "https://cinewatch-t7dj.onrender.com/api";
 
 // Helper: get stored token
 const getToken = () => localStorage.getItem("cinewatch-token");
