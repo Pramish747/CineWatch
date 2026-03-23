@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap');
+@import "tailwindcss";
+
+/* ─── CSS Design Tokens ─── */
+:root {
+  /* Brand */
+  --cw-accent: #8b5cf6;
+  --cw-accent-hover: #7c3aed;
+  --cw-accent-light: #c084fc;
+  --cw-red: #ef4444;
+
+  /* Dark theme (default) */
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #111118;
+  --bg-card: #1a1a2e;
+  --bg-elevated: #16213e;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --border-color: #2d2d44;
+  --shadow: 0 4px 24px rgba(0,0,0,0.6);
+
+  /* Gradients */
+  --gradient-hero: linear-gradient(to top, var(--bg-primary) 0%, rgba(10,10,15,0.5) 50%, transparent 100%);
+  --gradient-accent: linear-gradient(135deg, #8b5cf6, #6366f1);
+}
+
+/* Light theme */
+[data-theme="light"] {
+  --bg-primary: #f8f9ff;
+  --bg-secondary: #eef0ff;
+  --bg-card: #ffffff;
+  --bg-elevated: #e8eaf6;
+  --text-primary: #0f0f1a;
+  --text-secondary: #374151;
+  --text-muted: #6b7280;
+  --border-color: #d1d5db;
+  --shadow: 0 4px 24px rgba(0,0,0,0.1);
+  --gradient-hero: linear-gradient(to top, var(--bg-primary) 0%, rgba(248,249,255,0.5) 50%, transparent 100%);
+}
+
+/* ─── Base ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, color 0.2s ease, border-color 0.3s ease;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cw-accent);
+}
+
+/* ─── Skeleton Loader ─── */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--bg-card) 25%,
+    var(--bg-elevated) 50%,
+    var(--bg-card) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+/* ─── Fade-in animation ─── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+/* ─── Hover lift ─── */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: var(--shadow);
+}
+
+/* ─── Glow button ─── */
+.btn-accent {
+  background: var(--gradient-accent);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+}
+.btn-accent:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+.btn-accent:active {
+  transform: scale(0.98);
+}
