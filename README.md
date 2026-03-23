@@ -1,10 +1,10 @@
 # 🎬 CineWatch
 
 A polished, full-stack cinematic web application built with the **MERN stack** (MongoDB, Express, React, Node.js). Discover trending movies, get AI-powered recommendations via Gemini, and manage your personal watchlist, favorites, and notes.
-
+Live Deployed: https://cinewatch-1.onrender.com/
 ---
 
-## ✨ Features
+##  Features
 
 - 🎥 **Movie Discovery** — Browse trending, top-rated, now playing, and upcoming movies (powered by TMDB)
 - 🤖 **AI Movie Picks** — Personalized recommendations via Google Gemini AI
@@ -59,7 +59,7 @@ AIFlix-main/
 
 ---
 
-## 🚀 Local Setup
+##  Local Setup
 
 ### 1. Clone the repository
 
