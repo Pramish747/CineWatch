@@ -1,6 +1,8 @@
 # 🎬 CineWatch
 
 A polished, full-stack cinematic web application built with the **MERN stack** (MongoDB, Express, React, Node.js). Discover trending movies, get AI-powered recommendations via Gemini, and manage your personal watchlist, favorites, and notes.
+
+---
 Live Deployed: https://cinewatch-1.onrender.com/
 ---
 
